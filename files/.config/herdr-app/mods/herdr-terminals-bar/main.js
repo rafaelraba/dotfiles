@@ -2,7 +2,7 @@
 
 import { View, div, svg, image } from "gpui-kit";
 import { h_flex } from "gpui-base";
-import { spaces, panes, run, theme, home, openOverlay, layout, window as win } from "herdr";
+import { spaces, panes, run, theme, home, openOverlay, window as win } from "herdr";
 
 const C = {
   tray: "#1d1f22",
@@ -35,9 +35,9 @@ function tile(t, p) {
   return div()
     .relative()
     .flex_none()
-    .w(26)
-    .h(26)
-    .rounded(7)
+    .w(20)
+    .h(20)
+    .rounded(6)
     .border_1()
     .border_color("#ffffff14")
     .bg(g?.tile ?? C.chip)
@@ -45,10 +45,10 @@ function tile(t, p) {
     .items_center()
     .justify_center()
     .when(Boolean(g?.icon), (el) =>
-      el.child(g.tint ? svg(g.icon).size(15).text_color(g.color ?? C.text) : image(g.icon).w(15).h(15)),
+      el.child(g.tint ? svg(g.icon).size(12).text_color(g.color ?? C.text) : image(g.icon).w(12).h(12)),
     )
     .when(Boolean(dot), (el) =>
-      el.child(div().absolute().top(-4).right(-4).w(11).h(11).rounded_full().border_2().border_color(C.tray).bg(dot)),
+      el.child(div().absolute().top(-3).right(-3).w(9).h(9).rounded_full().border_2().border_color(C.tray).bg(dot)),
     );
 }
 
@@ -74,7 +74,7 @@ function windowButton(id, icon, command) {
       .cursor_pointer()
       .hover((s) => s.bg(C.edge).text_color(C.text))
       .on_click(() => run(command))
-      .child(svg(`mods/terminals-bar-graph/${icon}.svg`).size(14)),
+      .child(svg(`mods/herdr-terminals-bar/${icon}.svg`).size(14)),
   );
 }
 
@@ -88,33 +88,7 @@ function iconButton(id, icon, onClick) {
     .cursor_pointer()
     .hover((s) => s.bg(C.chip).text_color(C.text))
     .on_click(onClick)
-    .child(svg(`mods/terminals-bar-graph/${icon}.svg`).size(17));
-}
-
-function findNode(node, id) {
-  if (node?.id === id) return node;
-  for (const child of node?.children ?? []) {
-    const found = findNode(child, id);
-    if (found) return found;
-  }
-  return null;
-}
-
-function panelButton(id, label, icon) {
-  const root = layout();
-  const panel = findNode(root, "panel"), body = findNode(root, "panel-body");
-  const active = Boolean(panel && !panel.hidden && body?.active === id);
-  return own(h_flex()).id(`tm-panel-${id}`).flex_none().h(30).px(9).gap(5)
-    .items_center().rounded(8).cursor_pointer().text_size(12)
-    .bg(active ? C.chip : "#00000000").text_color(active ? C.text : C.dim)
-    .hover(s => s.bg(C.chip).text_color(C.text))
-    .on_click(() => {
-      if (active) run("layout.hide", { id: "panel" });
-      else {
-        run("layout.select", { stack: "panel-body", child: id });
-        run("layout.show", { id: "panel" });
-      }
-    }).child(svg(icon).size(14)).child(label);
+    .child(svg(`mods/herdr-terminals-bar/${icon}.svg`).size(17));
 }
 
 export default class TerminalsBar extends View {
@@ -138,7 +112,7 @@ export default class TerminalsBar extends View {
         .pr(12)
         .gap(9)
         .items_center()
-        .rounded(13)
+        .rounded(10)
         .border_1()
         .cursor_pointer()
         .text_size(13)
@@ -166,39 +140,17 @@ export default class TerminalsBar extends View {
       // macOS: the window buttons sit here (the layout's traffic_lights).
       .when(w.platform === "macos" && w.titlebar === "none" && !w.fullscreen, (el) => el.pl(72))
       .child(
-        own(h_flex())
-          .id("tm-space")
-          .flex_none()
-          .h(30)
-          .pl(10)
-          .pr(12)
-          .gap(8)
-          .items_center()
-          .rounded_full()
-          .bg(C.chip)
-          .cursor_pointer()
-          .text_size(13)
-          .text_color(C.dim)
-          .hover((s) => s.text_color(C.text))
-          .on_click(() => openOverlay({ mod: "picker", kind: "popup", at: "top", offset: 40, width: 640, height: 0.8 }))
-          .child(svg("mods/terminals-bar-graph/stack.svg").size(15))
-          .child(div().max_w(160).truncate().text_color(C.text).child(space.name)),
-      )
-      .child(
         h_flex()
           .flex_shrink(1)
           .min_w(0)
-          .h(36)
-          .p(3)
-          .gap(3)
-          .rounded(16)
+          .h(30)
+          .p(2)
+          .gap(2)
+          .rounded(12)
           .bg(C.tray)
           .children(space.tabs.map(tab)),
       )
       .child(div().flex_1())
-      .child(panelButton("files", "Files", "mods/workspace-chrome/folder.svg"))
-      .child(panelButton("changes", "Changes", "mods/changes/changes.svg"))
-      .child(panelButton("graph", "Graph", "mods/git-graph/icons/graph.svg"))
       .child(iconButton("tm-keys", "command", () => run("app.palette")))
       .child(iconButton("tm-new", "plus", () => run("tab.new", { space: space.id })))
       .when(Boolean(w.buttons), (el) =>

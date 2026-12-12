@@ -2,7 +2,7 @@
   "place": "none",
   "title": "Terminals tabs",
   "cloned_from": {
-    "name": "terminals-bar",
-    "version": "0.1.9"
+    "name": "terminals-bar-graph",
+    "version": "0.1.21"
   }
 }

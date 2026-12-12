@@ -160,193 +160,67 @@
     {
       "source": "files/.config/herdr-app/keys.json",
       "target": ".config/herdr-app/keys.json",
-      "sha256": "acf85fc934f491692f7d30f8a8a3ea36b56c561cf20f09955e35c0c5d011688b",
+      "sha256": "73a5fd3f625a3c6aee371e02dadeca0b6196b4fbacf49e889f765f3830d69c60",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/layouts/terminals-graph.json",
-      "target": ".config/herdr-app/layouts/terminals-graph.json",
-      "sha256": "b9b5995f5ccf8a0bff5e9915de2eb343a9086841ef7e57b5a718ea3f326c6893",
+      "source": "files/.config/herdr-app/layouts/herdr-terminals.json",
+      "target": ".config/herdr-app/layouts/herdr-terminals.json",
+      "sha256": "2c62327d1a9f044409730536bce561136f370f5aca3dc065e1babdadd67f7aa6",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/mods/git-graph/LICENSE",
-      "target": ".config/herdr-app/mods/git-graph/LICENSE",
-      "sha256": "8220c0f32f0d9d4ebfb1d2a12734e26bbdf1a3d2127e103b041dfefd9a4628cf",
+      "source": "files/.config/herdr-app/mods/herdr-terminals-bar/command.svg",
+      "target": ".config/herdr-app/mods/herdr-terminals-bar/command.svg",
+      "sha256": "d734fb3562cd3a137ac4428b03b6fb246f407950b53b7f362a4cf64ffb745a38",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/mods/git-graph/act.js",
-      "target": ".config/herdr-app/mods/git-graph/act.js",
-      "sha256": "9607ed3210c065717fef48287578fcf118907f28de40202625f4e1c778572bdb",
+      "source": "files/.config/herdr-app/mods/herdr-terminals-bar/main.js",
+      "target": ".config/herdr-app/mods/herdr-terminals-bar/main.js",
+      "sha256": "fdf0cdb2a81d20c48d12d4843b33601b9d52971f41bc3f8c838c24eb44664706",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/mods/git-graph/dialog.js",
-      "target": ".config/herdr-app/mods/git-graph/dialog.js",
-      "sha256": "1722bbe127560e51102297897dbbc8297817ab044cb287e0f5d7dbdaa812d2f6",
+      "source": "files/.config/herdr-app/mods/herdr-terminals-bar/mod.json",
+      "target": ".config/herdr-app/mods/herdr-terminals-bar/mod.json",
+      "sha256": "592cb3643868f6e4354e32b887c3b1d0626b2554d298e88bbc5651f86ac742cc",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/mods/git-graph/git.js",
-      "target": ".config/herdr-app/mods/git-graph/git.js",
-      "sha256": "d111df18ed719cf7b45552d528e0a6cab75e1ee31a23768b58eeb21fa888c213",
+      "source": "files/.config/herdr-app/mods/herdr-terminals-bar/plus.svg",
+      "target": ".config/herdr-app/mods/herdr-terminals-bar/plus.svg",
+      "sha256": "cf054017881f9b1036c6c46c3ed7bd0c913f2cff23da72f02487dcc0b705da10",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/mods/git-graph/graph.js",
-      "target": ".config/herdr-app/mods/git-graph/graph.js",
-      "sha256": "a0fe8770e4cd0ebf9a8f22026efcd252fa793e2474d9c48c61dceb1e1efb239b",
+      "source": "files/.config/herdr-app/mods/herdr-terminals-bar/stack.svg",
+      "target": ".config/herdr-app/mods/herdr-terminals-bar/stack.svg",
+      "sha256": "26c5bc47183e751c7e1e429fd0cd9bbdfeb55fa258c6ae61b1dd7280e7357e63",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/LICENSE-lucide.txt",
-      "target": ".config/herdr-app/mods/git-graph/icons/LICENSE-lucide.txt",
-      "sha256": "25869d4cb36de0814aa5cf775f5312f6ce8e3749d9c381b18de2e86858c33e09",
+      "source": "files/.config/herdr-app/mods/herdr-terminals-bar/win-close.svg",
+      "target": ".config/herdr-app/mods/herdr-terminals-bar/win-close.svg",
+      "sha256": "cc37e6c73912d33c9ac769f77571871867b52c18445075b9603f2609186757e1",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/branch.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/branch.svg",
-      "sha256": "ab2b756edd3e1f12b4ef83a5fd635f84e1de89d830520fb00c4288ca24b0255d",
+      "source": "files/.config/herdr-app/mods/herdr-terminals-bar/win-max.svg",
+      "target": ".config/herdr-app/mods/herdr-terminals-bar/win-max.svg",
+      "sha256": "f723f748360c904366e5ad522e0bb6b95bd4feaf39842ffc5bfe78fe6bfe9131",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/check.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/check.svg",
-      "sha256": "b530d60d6c39c3ff4aa172743239767ced4b2f1ebf3309c06dc15335a64076cc",
+      "source": "files/.config/herdr-app/mods/herdr-terminals-bar/win-min.svg",
+      "target": ".config/herdr-app/mods/herdr-terminals-bar/win-min.svg",
+      "sha256": "1423d93169ac8744e7c01a59b8b9d076a3d1b02912f0a1fabfe4415c4b6a86bc",
       "mode": 420
     },
     {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/cherry.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/cherry.svg",
-      "sha256": "689b82f1706a6cdfe7d355338365380ca0d05a134ae8bc0199b8eedff26b7f41",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/cloud.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/cloud.svg",
-      "sha256": "374b9a9a69c1ebf3fa5d115ae56cee812367a75e87cbfb0f1163edb99324940f",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/commit.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/commit.svg",
-      "sha256": "d2db5a02b5e86b2a973b555151aaa12981bfe9fc9158b63b8a8b6ae08e9bb38f",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/copy.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/copy.svg",
-      "sha256": "a843b3977ad6be55232c4cc4fa618f26c3d25f6901fdf2a5d1bde008583d9a27",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/fetch.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/fetch.svg",
-      "sha256": "58e4dfb3b5f8c5433cb6ed6a8f0a550d59166f45258d246306a739dedce80a23",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/folder.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/folder.svg",
-      "sha256": "1ad63c84bf9288bcba5724ee8a626aecd44ff972778d7663a3852076fadc7909",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/graph.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/graph.svg",
-      "sha256": "eb133cb50fad44be960eb83b07ab22ed52c8be9307b753738b22c4e5d8369e83",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/merge.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/merge.svg",
-      "sha256": "f8e4a1fe342b35a1f95e24919e813a7f99d9884ce6b1bc231dba3c2c1100086b",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/plus.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/plus.svg",
-      "sha256": "2b9a2e22b4c367eea96a8757ac9a358e59a5b05a435c0e12a30b27ae77ba26b4",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/push.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/push.svg",
-      "sha256": "d394b6a5b8e2fd10ea403e4cf153b8126d9c241ebf4bf292f62c60efcd61d83a",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/rebase.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/rebase.svg",
-      "sha256": "ed1335306841d50a2725fdfb399c3d50b71e152652ff00f706a3bd2e79822241",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/refresh.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/refresh.svg",
-      "sha256": "432be206c20a5e00e9b2279d19e276926d1216228492a381f6c76353a21071cd",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/rename.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/rename.svg",
-      "sha256": "439e5772e3b585d45639678409226c580e633160d661be6a9e7a65f8122520bf",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/reset.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/reset.svg",
-      "sha256": "e774de36a2ad7603dbad24eff55eeb063242091cfd5b97ab52f4272900044333",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/revert.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/revert.svg",
-      "sha256": "1f35d5b8d4fb27a2c524097e46d38790db87732af6e59d3d638d86a812520885",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/stash.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/stash.svg",
-      "sha256": "2f3687c71668b8db5975d1efec56a83af75711bc77fe7743de32ceb9a66077fe",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/tag.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/tag.svg",
-      "sha256": "c14e922d8fe26974a8a74b181c8eeba0ed76658771a88a74da7451a2d03229b8",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/icons/trash.svg",
-      "target": ".config/herdr-app/mods/git-graph/icons/trash.svg",
-      "sha256": "66e0cd0adc2f7ed95886bb37c4490a7c8b93a8ec2f965d4fe8180138363e8893",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/lanes.js",
-      "target": ".config/herdr-app/mods/git-graph/lanes.js",
-      "sha256": "998b1afc7fda86a83875bcb21fccac8f5b57aef8cd8fc4a9856afe1f56b05abe",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/main.js",
-      "target": ".config/herdr-app/mods/git-graph/main.js",
-      "sha256": "ed3d181dcdd8abfc4c1cab6e53f8dbd696983c09105bfceef24d24f4760277e8",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/menu.js",
-      "target": ".config/herdr-app/mods/git-graph/menu.js",
-      "sha256": "ac60037a0f20e123098d8dc97dbbc4b583436d91acfbedd042e9ab97d2719fad",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/git-graph/mod.json",
-      "target": ".config/herdr-app/mods/git-graph/mod.json",
-      "sha256": "58d21b1522f57e9ad0b40d6b368ef6d4e86929371272b97cec3be9f681e523bb",
+      "source": "files/.config/herdr-app/mods/herdr-terminals-bar/win-restore.svg",
+      "target": ".config/herdr-app/mods/herdr-terminals-bar/win-restore.svg",
+      "sha256": "305627c33e766569dbbb11c58324f36ac0b04e6799c65413f15e5a043479e1a4",
       "mode": 420
     },
     {
@@ -359,60 +233,6 @@
       "source": "files/.config/herdr-app/mods/scratch-terminal/mod.json",
       "target": ".config/herdr-app/mods/scratch-terminal/mod.json",
       "sha256": "bbae6ff78c497631ee1684b5403e064b628ff7d641aae02d2fa7b64aeba71739",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/terminals-bar-graph/command.svg",
-      "target": ".config/herdr-app/mods/terminals-bar-graph/command.svg",
-      "sha256": "d734fb3562cd3a137ac4428b03b6fb246f407950b53b7f362a4cf64ffb745a38",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/terminals-bar-graph/main.js",
-      "target": ".config/herdr-app/mods/terminals-bar-graph/main.js",
-      "sha256": "a4d4387f163365ead12f0cf8dd333328c70003da7013ae7c987f3197d8660ed5",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/terminals-bar-graph/mod.json",
-      "target": ".config/herdr-app/mods/terminals-bar-graph/mod.json",
-      "sha256": "7bd44209fd03e05e344b5941ccf31da1f69c5cc952aa22515aa3c35cd719f855",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/terminals-bar-graph/plus.svg",
-      "target": ".config/herdr-app/mods/terminals-bar-graph/plus.svg",
-      "sha256": "cf054017881f9b1036c6c46c3ed7bd0c913f2cff23da72f02487dcc0b705da10",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/terminals-bar-graph/stack.svg",
-      "target": ".config/herdr-app/mods/terminals-bar-graph/stack.svg",
-      "sha256": "26c5bc47183e751c7e1e429fd0cd9bbdfeb55fa258c6ae61b1dd7280e7357e63",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/terminals-bar-graph/win-close.svg",
-      "target": ".config/herdr-app/mods/terminals-bar-graph/win-close.svg",
-      "sha256": "cc37e6c73912d33c9ac769f77571871867b52c18445075b9603f2609186757e1",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/terminals-bar-graph/win-max.svg",
-      "target": ".config/herdr-app/mods/terminals-bar-graph/win-max.svg",
-      "sha256": "f723f748360c904366e5ad522e0bb6b95bd4feaf39842ffc5bfe78fe6bfe9131",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/terminals-bar-graph/win-min.svg",
-      "target": ".config/herdr-app/mods/terminals-bar-graph/win-min.svg",
-      "sha256": "1423d93169ac8744e7c01a59b8b9d076a3d1b02912f0a1fabfe4415c4b6a86bc",
-      "mode": 420
-    },
-    {
-      "source": "files/.config/herdr-app/mods/terminals-bar-graph/win-restore.svg",
-      "target": ".config/herdr-app/mods/terminals-bar-graph/win-restore.svg",
-      "sha256": "305627c33e766569dbbb11c58324f36ac0b04e6799c65413f15e5a043479e1a4",
       "mode": 420
     },
     {
@@ -436,7 +256,7 @@
     {
       "source": "files/.config/herdr-app/settings.json",
       "target": ".config/herdr-app/settings.json",
-      "sha256": "54192547b7923d1ccd07a05ab709fa5af6486e5ee788dbdcec8e5cafc2cbde53",
+      "sha256": "e376a6744bd2b3d58fdd785574780eedea0fb63d9a33c82f1287b4b59032f038",
       "mode": 420
     },
     {
@@ -850,53 +670,6 @@
     ".pi/agent/settings.json": "local",
     ".pi/agent/keybindings.json": "local",
     ".pi/agent/mcp.json": "local",
-    ".config/herdr-app/keys.json": "Herdr app (personal)",
-    ".config/herdr-app/settings.json": "Herdr app (personal)",
-    ".config/herdr-app/layouts/terminals-graph.json": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/LICENSE": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/act.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/dialog.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/git.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/graph.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/LICENSE-lucide.txt": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/branch.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/check.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/cherry.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/cloud.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/commit.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/copy.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/fetch.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/folder.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/graph.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/merge.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/plus.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/push.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/rebase.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/refresh.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/rename.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/reset.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/revert.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/stash.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/tag.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/icons/trash.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/lanes.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/main.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/menu.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/git-graph/mod.json": "Herdr app (personal)",
-    ".config/herdr-app/mods/scratch-terminal/main.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/scratch-terminal/mod.json": "Herdr app (personal)",
-    ".config/herdr-app/mods/terminals-bar-graph/command.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/terminals-bar-graph/main.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/terminals-bar-graph/mod.json": "Herdr app (personal)",
-    ".config/herdr-app/mods/terminals-bar-graph/plus.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/terminals-bar-graph/stack.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/terminals-bar-graph/win-close.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/terminals-bar-graph/win-max.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/terminals-bar-graph/win-min.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/terminals-bar-graph/win-restore.svg": "Herdr app (personal)",
-    ".config/herdr-app/mods/tui-prefix/main.js": "Herdr app (personal)",
-    ".config/herdr-app/mods/tui-prefix/mod.json": "Herdr app (personal)",
-    ".config/herdr-app/mods/tui-prefix/shortcuts.test.mjs": "Herdr app (personal)",
     ".config/hypr/hyprland.lua": "Hyprland",
     ".config/hypr/autostart.lua": "Hyprland",
     ".config/hypr/bindings.lua": "Hyprland",
@@ -981,7 +754,24 @@
     ".config/fish/functions/fish_user_key_bindings.fish": "local",
     ".config/fish/functions/h.fish": "local",
     ".config/fish/functions/nvim.fish": "local",
-    ".config/fish/conf.d/20-portable-aliases.fish": "reviewed Omarchy Bash alias translations"
+    ".config/fish/conf.d/20-portable-aliases.fish": "reviewed Omarchy Bash alias translations",
+    ".config/herdr-app/keys.json": "Herdr app (personal)",
+    ".config/herdr-app/settings.json": "Herdr app (personal)",
+    ".config/herdr-app/layouts/herdr-terminals.json": "Herdr app (personal)",
+    ".config/herdr-app/mods/herdr-terminals-bar/command.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/herdr-terminals-bar/main.js": "Herdr app (personal)",
+    ".config/herdr-app/mods/herdr-terminals-bar/mod.json": "Herdr app (personal)",
+    ".config/herdr-app/mods/herdr-terminals-bar/plus.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/herdr-terminals-bar/stack.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/herdr-terminals-bar/win-close.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/herdr-terminals-bar/win-max.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/herdr-terminals-bar/win-min.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/herdr-terminals-bar/win-restore.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/scratch-terminal/main.js": "Herdr app (personal)",
+    ".config/herdr-app/mods/scratch-terminal/mod.json": "Herdr app (personal)",
+    ".config/herdr-app/mods/tui-prefix/main.js": "Herdr app (personal)",
+    ".config/herdr-app/mods/tui-prefix/mod.json": "Herdr app (personal)",
+    ".config/herdr-app/mods/tui-prefix/shortcuts.test.mjs": "Herdr app (personal)"
   },
   "excluded": [
     "credentials, history, sessions, caches, trust, models-store, node_modules",
