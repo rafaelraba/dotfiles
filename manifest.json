@@ -178,7 +178,7 @@
     {
       "source": "files/.config/herdr-app/mods/herdr-terminals-bar/main.js",
       "target": ".config/herdr-app/mods/herdr-terminals-bar/main.js",
-      "sha256": "fdf0cdb2a81d20c48d12d4843b33601b9d52971f41bc3f8c838c24eb44664706",
+      "sha256": "1e5aa953cdebe753957ccf003b91a14cfb6cca79e3c208bbfd475b2886a9f20e",
       "mode": 420
     },
     {

@@ -117,7 +117,7 @@ export default class TerminalsBar extends View {
         .cursor_pointer()
         .text_size(13)
         .when(c.active, (el) => el.bg(C.tab).border_color(C.tabEdge))
-        .when(!c.active, (el) => el.border_color("#00000000").hover((s) => s.bg(C.hover)))
+        .when(!c.active, (el) => el.bg(C.tray).border_color("#00000000").hover((s) => s.bg("#26292d")))
         .on_click(() => run("tab.select", { id: c.id }))
         .on_mouse_down("right", () =>
           openOverlay({ mod: "menu", kind: "popup", width: 200, props: { tab: "tab", target: { id: c.id, space: space.id } } }),
@@ -144,10 +144,9 @@ export default class TerminalsBar extends View {
           .flex_shrink(1)
           .min_w(0)
           .h(30)
-          .p(2)
-          .gap(2)
+          .p(0)
+          .gap(8)
           .rounded(12)
-          .bg(C.tray)
           .children(space.tabs.map(tab)),
       )
       .child(div().flex_1())
