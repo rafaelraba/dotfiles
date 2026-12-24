@@ -9,7 +9,9 @@ import { h_flex, v_flex } from "gpui-base";
 import { appHome, checking, exec, home, readTextFile, run, theme } from "herdr";
 
 const FIRST = ["claude", "codex", "agy"];
-const ASK_EVERY = 15 * 60000;
+const ASK_EVERY = 2 * 60000; // agy and NaN
+const CLAUDE_EVERY = 5 * 60000; // Anthropic limits how often its usage can be asked
+const KEEP = 15 * 60000; // how long the last numbers stand in for failed calls
 // Icon and color per provider; the rest get the generic icon and the theme's accent.
 const BRANDS = {
   claude: { icon: "icons/claude.svg", color: "#d97757" },
@@ -95,8 +97,11 @@ export default class Usage extends View {
     this.records = [];
     this.agy = null;
     this.agyAt = 0;
+    this.agyRead = 0;
     this.nan = null;
     this.nanAt = 0;
+    this.nanRead = 0;
+    this.claudeAt = Date.now();
     this.busy = false;
     this.width = 310;
     this.folded = localStorage.getItem("folded") === "true";
@@ -114,6 +119,13 @@ export default class Usage extends View {
   async read(force) {
     const dir = `${home()}/.local/state/omarchy/agents/usage`;
     const found = [];
+    // Omarchy asks every 15 minutes; its own reuse window still applies here.
+    if (!checking() && !force && Date.now() - this.claudeAt >= CLAUDE_EVERY - 5000) {
+      this.claudeAt = Date.now();
+      try {
+        await exec("omarchy", ["agent", "usage", "update", "--limits-only", "claude"], { timeout: 30000 });
+      } catch (_error) { /* the record keeps its last state */ }
+    }
     try {
       const list = await exec("ls", [dir]);
       for (const file of list.stdout.split("\n").filter((f) => f.endsWith(".json"))) {
@@ -128,23 +140,26 @@ export default class Usage extends View {
 
     const gemini = found.find((r) => r.id === "agy");
     if (gemini && !gemini.limits?.length) {
-      if (!checking() && (force || Date.now() - this.agyAt > ASK_EVERY)) {
+      if (!checking() && (force || Date.now() - this.agyAt >= ASK_EVERY - 5000)) {
         this.agyAt = Date.now();
         try {
           const r = await exec("bash", [`${appHome()}/mods/my-usage/agy-usage.sh`], { timeout: 30000 });
           const limits = agyLimits(r.stdout);
-          this.agy = limits.length ? limits : null;
-        } catch (_error) { this.agy = null; }
+          if (limits.length) { this.agy = limits; this.agyRead = Date.now(); }
+        } catch (_error) { /* a failed call keeps the last numbers for a while */ }
+        if (Date.now() - this.agyRead > KEEP) this.agy = null;
       }
       if (this.agy) Object.assign(gemini, { limits: this.agy, usageStatusText: "", limitsStale: false });
     }
 
-    if (!checking() && (force || Date.now() - this.nanAt > ASK_EVERY)) {
+    if (!checking() && (force || Date.now() - this.nanAt >= ASK_EVERY - 5000)) {
       this.nanAt = Date.now();
       try {
         const r = await exec("bash", [`${appHome()}/mods/my-usage/nan-usage.sh`, nanPeriod().start], { timeout: 20000 });
-        this.nan = nanRecord(r.stdout);
-      } catch (_error) { this.nan = null; }
+        const record = nanRecord(r.stdout);
+        if (!record || record.models || record.limits.length) { this.nan = record; this.nanRead = Date.now(); }
+      } catch (_error) { /* a failed call keeps the last numbers for a while */ }
+      if (Date.now() - this.nanRead > KEEP) this.nan = null;
     }
     if (this.nan) found.push(this.nan);
     this.records = found;
