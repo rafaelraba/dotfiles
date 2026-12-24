@@ -2,7 +2,7 @@
 
 import { View, div, svg, image } from "gpui-kit";
 import { h_flex } from "gpui-base";
-import { spaces, panes, run, theme, home, openOverlay, window as win } from "herdr";
+import { spaces, panes, run, theme, home, openOverlay, layout, window as win } from "herdr";
 
 const C = {
   tray: "#1d1f22",
@@ -54,6 +54,12 @@ function tile(t, p) {
 
 // A control in the draggable bar: the press is its own, not the window's
 // (a right press there would open the system's window menu).
+// The sidebar already names the space; the bar does only while the sidebar is hidden.
+function sidebarHidden() {
+  const find = (n) => (n?.id === "sidebar" ? n : (n?.children ?? []).map(find).find(Boolean));
+  return Boolean(find(layout())?.hidden);
+}
+
 function own(el) {
   return el.on_mouse_down("left", (_e, cx) => cx.stop_propagation()).on_mouse_down("right", (_e, cx) => cx.stop_propagation());
 }
@@ -76,19 +82,6 @@ function windowButton(id, icon, command) {
       .on_click(() => run(command))
       .child(svg(`mods/herdr-terminals-bar/${icon}.svg`).size(14)),
   );
-}
-
-function iconButton(id, icon, onClick) {
-  return own(div())
-    .id(id)
-    .flex_none()
-    .p(7)
-    .rounded(8)
-    .text_color(C.dim)
-    .cursor_pointer()
-    .hover((s) => s.bg(C.chip).text_color(C.text))
-    .on_click(onClick)
-    .child(svg(`mods/herdr-terminals-bar/${icon}.svg`).size(17));
 }
 
 export default class TerminalsBar extends View {
@@ -139,19 +132,39 @@ export default class TerminalsBar extends View {
       .items_center()
       // macOS: the window buttons sit here (the layout's traffic_lights).
       .when(w.platform === "macos" && w.titlebar === "none" && !w.fullscreen, (el) => el.pl(72))
+      // Hidden sidebar: the sheet below gets an 8px margin (sheet-left-margin); match it.
+      .when(sidebarHidden(), (el) =>
+        el.pl(8).child(
+          own(h_flex())
+            .id("tm-space")
+            .flex_none()
+            .h(34)
+            .pl(10)
+            .pr(12)
+            .gap(8)
+            .items_center()
+            .rounded_full()
+            .bg(C.chip)
+            .cursor_pointer()
+            .text_size(13)
+            .text_color(C.dim)
+            .hover((s) => s.text_color(C.text))
+            .on_click(() => openOverlay({ mod: "picker", kind: "popup", at: "top", offset: 40, width: 640, height: 0.8 }))
+            .child(svg("mods/herdr-terminals-bar/stack.svg").size(15))
+            .child(div().max_w(160).truncate().text_color(C.text).child(space.name)),
+        ),
+      )
       .child(
         h_flex()
           .flex_shrink(1)
           .min_w(0)
-          .h(30)
+          .h(34)
           .p(0)
           .gap(8)
           .rounded(12)
           .children(space.tabs.map(tab)),
       )
       .child(div().flex_1())
-      .child(iconButton("tm-keys", "command", () => run("app.palette")))
-      .child(iconButton("tm-new", "plus", () => run("tab.new", { space: space.id })))
       .when(Boolean(w.buttons), (el) =>
         el.child(
           h_flex()

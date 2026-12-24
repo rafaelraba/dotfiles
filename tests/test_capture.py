@@ -115,6 +115,7 @@ class CaptureTests(unittest.TestCase):
         (mod / 'main.js').write_text('export default 1;\n')
         (mod / 'mod.json').write_text('{"place": "none"}')
         (mod / 'icons/x.svg').write_text('<svg/>')
+        (mod / 'helper.sh').write_text('#!/bin/bash\n')
         (mod / 'gpui-kit.d.ts').write_text('generated')
         (mod / 'jsconfig.json').write_text('{}')
         (mod / 'main.js.bak-visible').write_text('backup')
@@ -129,6 +130,7 @@ class CaptureTests(unittest.TestCase):
         self.assertEqual(targets, {'.config/herdr-app/layouts/mine.json',
                                    '.config/herdr-app/mods/scratch/main.js',
                                    '.config/herdr-app/mods/scratch/mod.json',
+                                   '.config/herdr-app/mods/scratch/helper.sh',
                                    '.config/herdr-app/mods/scratch/icons/x.svg'})
 
     def test_herdr_capture_writes_snapshot_with_keys_and_settings(self):

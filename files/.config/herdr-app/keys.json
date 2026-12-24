@@ -65,11 +65,13 @@
     "alt-enter": "pane.split:down",
     "alt-shift-enter": "pane.split:right",
     "alt-escape": "pane.close",
+    "alt-f": "mod.open:scratch-terminal",
     "ctrl-alt-left": "pane.go:left",
     "ctrl-alt-down": "pane.go:down",
     "ctrl-alt-up": "pane.go:up",
     "ctrl-alt-right": "pane.go:right",
-    "ctrl-a": "mod.open:tui-prefix"
+    "ctrl-a": "mod.open:tui-prefix",
+    "ctrl-shift-y": "layout.toggle:usage"
   },
   "terminal": {
     "ctrl-backspace": "send:\u0017",

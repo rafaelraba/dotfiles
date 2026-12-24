@@ -216,7 +216,7 @@
           "id": "sidebar-top",
           "type": "block",
           "content": {
-            "mod": "sheet-side",
+            "mod": "my-sheet-side",
             "props": {
               "part": "top"
             }
@@ -234,7 +234,7 @@
               "id": "spaces",
               "type": "block",
               "content": {
-                "mod": "sheet-side",
+                "mod": "my-sheet-side",
                 "props": {
                   "part": "spaces"
                 }
@@ -248,7 +248,7 @@
               "id": "agents",
               "type": "block",
               "content": {
-                "mod": "sheet-side",
+                "mod": "my-sheet-side",
                 "props": {
                   "part": "agents"
                 }
@@ -267,10 +267,20 @@
           }
         },
         {
+          "id": "usage",
+          "type": "block",
+          "content": {
+            "mod": "my-usage"
+          },
+          "size": {
+            "px": 126
+          }
+        },
+        {
           "id": "sidebar-footer",
           "type": "block",
           "content": {
-            "mod": "sheet-side",
+            "mod": "my-sheet-side",
             "props": {
               "part": "foot"
             }
@@ -281,7 +291,7 @@
         }
       ],
       "size": {
-        "px": 268
+        "px": 310
       },
       "min": 44,
       "max": 480,
@@ -298,7 +308,7 @@
             "mod": "herdr-terminals-bar"
           },
           "size": {
-            "px": 38
+            "px": 42
           },
           "window_drag": true
         },
@@ -339,10 +349,10 @@
                       },
                       "focus": {
                         "width": 1,
-                        "color": "accent"
+                        "color": "border"
                       },
                       "focus_lone": false,
-                      "veil": 0.15000000596046448,
+                      "veil": 0.45,
                       "gap": 1,
                       "lone": true
                     }

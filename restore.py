@@ -37,6 +37,7 @@ FILE_TARGETS = {'.config/fish/config.fish', '.config/starship.toml',
                 '.config/alacritty/alacritty.toml', '.config/ghostty/config',
                 '.config/git/config', '.config/git/ignore',
                 '.config/herdr/config.toml', '.config/herdr/plugins.json',
+                '.config/herdr/usage.sh',
                 '.config/btop/btop.conf', '.config/mise/config.toml', '.config/voxtype/config.toml',
                 '.config/input-remapper-2/config.json',
                 '.config/environment.d/omarchy-firefox-wayland.conf', '.config/mimeapps.list'}

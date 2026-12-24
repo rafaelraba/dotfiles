@@ -1,0 +1,14 @@
+{
+  "place": "none",
+  "palette": [
+    {
+      "title": "Mostrar u ocultar consumo",
+      "command": "layout.toggle",
+      "args": {
+        "id": "usage"
+      },
+      "group": "Consumo",
+      "words": "usage limits limites suscripciones"
+    }
+  ]
+}

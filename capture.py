@@ -31,7 +31,7 @@ OMARCHY = Path('/usr/share/omarchy/default/agents/skills')
 # of the folder is app state (shared/view/window json, layouts/.state, telemetry).
 HERDR = '.config/herdr-app'
 HERDR_SINGLES = tuple(HERDR + '/' + name for name in ('keys.json', 'settings.json', 'programs.json'))
-HERDR_MOD_SUFFIXES = ('.js', '.mjs', '.svg', '.txt')
+HERDR_MOD_SUFFIXES = ('.js', '.mjs', '.sh', '.svg', '.txt')
 HERDR_MOD_NAMES = ('mod.json', 'LICENSE')
 # Hyprland (Omarchy): the person's config files, not the .bak copies beside them.
 HYPR_SINGLES = tuple('.config/hypr/' + name for name in (
@@ -46,7 +46,7 @@ DESKTOP_SINGLES = (
     '.config/omarchy/defaults/agent', '.config/omarchy/defaults/dictation',
     '.config/alacritty/alacritty.toml', '.config/ghostty/config',
     '.config/git/config', '.config/git/ignore',
-    '.config/herdr/config.toml', '.config/herdr/plugins.json',
+    '.config/herdr/config.toml', '.config/herdr/plugins.json', '.config/herdr/usage.sh',
     '.config/btop/btop.conf', '.config/mise/config.toml', '.config/voxtype/config.toml',
     '.config/input-remapper-2/config.json',
     '.config/environment.d/omarchy-firefox-wayland.conf', '.config/mimeapps.list')

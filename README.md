@@ -60,9 +60,9 @@ Run `/login` in Pi to authenticate again and select an available model if the sa
 | Fish and Starship | Startup plus reviewed empty `fish_greeting`; no universal-variable dump |
 | Aliases | Reviewed portable subset of Omarchy Bash defaults translated to Fish in `conf.d/20-portable-aliases.fish` |
 | Hyprland (`~/.config/hypr`) | `hyprland.lua`, `autostart.lua`, `bindings.lua`, `input.lua`, `looknfeel.lua`, `monitors.lua`, `hyprsunset.conf`, `xdph.conf` |
-| Herdr app (`~/.config/herdr-app`) | Personal files only: `keys.json`, `settings.json`, `programs.json`, layouts and mods not listed in Herdr's `installed.json` (code, `mod.json`, SVG icons, licenses). Shipped mods/layouts, generated `.d.ts`/`jsconfig.json`, binaries, backups and app state are left out; Herdr regenerates them |
+| Herdr app (`~/.config/herdr-app`) | Personal files only: `keys.json`, `settings.json`, `programs.json`, layouts and mods not listed in Herdr's `installed.json` (code, shell helpers, `mod.json`, SVG icons, licenses). `my-usage` shows subscription limits in the sidebar from the records Omarchy's agents panel writes. Shipped mods/layouts, generated `.d.ts`/`jsconfig.json`, binaries, backups and app state are left out; Herdr regenerates them |
 | Omarchy (`~/.config/omarchy`) | `shell.json`, menu extension, branding, `defaults/{agent,dictation}`, personal hooks (`install-voxtype`, `setup-agent`, `setup-fingerprint`, `10-owe-sync`) and per-theme backgrounds (images). Shipped `*.sample` files and git-cloned themes are left out |
-| Terminals and tools | `alacritty.toml`, `ghostty/config`, `git/{config,ignore}`, `herdr/{config.toml,plugins.json}`, `btop.conf`, `mise/config.toml`, `voxtype/config.toml`, `input-remapper-2` (config + presets), `environment.d`, `mimeapps.list` |
+| Terminals and tools | `alacritty.toml`, `ghostty/config`, `git/{config,ignore}`, `herdr/{config.toml,plugins.json,usage.sh}`, `btop.conf`, `mise/config.toml`, `voxtype/config.toml`, `input-remapper-2` (config + presets), `environment.d`, `mimeapps.list` |
 | Neovim (`~/.config/nvim`) | LazyVim config, plugins and `lazy-lock.json`; Lazy reinstalls plugins on first start |
 | systemd user units | `voxtype.service`, `moshi-hook.service`, Ghostty override. Enablement links are not restored (see below) |
 

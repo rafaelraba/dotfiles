@@ -160,13 +160,13 @@
     {
       "source": "files/.config/herdr-app/keys.json",
       "target": ".config/herdr-app/keys.json",
-      "sha256": "73a5fd3f625a3c6aee371e02dadeca0b6196b4fbacf49e889f765f3830d69c60",
+      "sha256": "7a63a174865bdc08e929996ae5b41c66ee8018a617156815af1928cb7087cf6e",
       "mode": 420
     },
     {
       "source": "files/.config/herdr-app/layouts/herdr-terminals.json",
       "target": ".config/herdr-app/layouts/herdr-terminals.json",
-      "sha256": "2c62327d1a9f044409730536bce561136f370f5aca3dc065e1babdadd67f7aa6",
+      "sha256": "9b12a7c96baf724950bc67b5a461a5c2a647d4a804b78c65ebd2ee5b0689028f",
       "mode": 420
     },
     {
@@ -178,7 +178,7 @@
     {
       "source": "files/.config/herdr-app/mods/herdr-terminals-bar/main.js",
       "target": ".config/herdr-app/mods/herdr-terminals-bar/main.js",
-      "sha256": "1e5aa953cdebe753957ccf003b91a14cfb6cca79e3c208bbfd475b2886a9f20e",
+      "sha256": "548558afbc5264d798f83237399e573a8cfb70118f7cb211b1fe03989cf4713a",
       "mode": 420
     },
     {
@@ -224,6 +224,72 @@
       "mode": 420
     },
     {
+      "source": "files/.config/herdr-app/mods/my-sheet-side/agents.js",
+      "target": ".config/herdr-app/mods/my-sheet-side/agents.js",
+      "sha256": "434474d8e5cef177293cddfed4ac3dc09d7762ea52c89c9b4e3d31a773db3e74",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-sheet-side/main.js",
+      "target": ".config/herdr-app/mods/my-sheet-side/main.js",
+      "sha256": "bf31599a7127c6d9432bbc188a871f6af4cd84e83d322b564f423458083a47e9",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-sheet-side/menus.js",
+      "target": ".config/herdr-app/mods/my-sheet-side/menus.js",
+      "sha256": "9af45b03ea5c8481a7cb912a7f433217c48ca9b4069c413d98a3fd1d3c958837",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-sheet-side/mod.json",
+      "target": ".config/herdr-app/mods/my-sheet-side/mod.json",
+      "sha256": "ec4d3ade57a85b0fcdd49b02a31e0886cf77c83d9b6ecaf765ecae3661ccd9ec",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-sheet-side/sidebar.js",
+      "target": ".config/herdr-app/mods/my-sheet-side/sidebar.js",
+      "sha256": "a5d7ad9dd3fc0dcbcd0b4179c35e24bdb6853379d74ee7f4f69ca58f60a96833",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-sheet-side/spaces.js",
+      "target": ".config/herdr-app/mods/my-sheet-side/spaces.js",
+      "sha256": "2bc715edb100fa452aa2da30de500f5bee55d9010363231b73870eb5de5e3e4a",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-usage/agy-usage.sh",
+      "target": ".config/herdr-app/mods/my-usage/agy-usage.sh",
+      "sha256": "9a8dc3c8bc5ad4eba11fbf3ae2462c5c2e272c82b80369dc68052cb3884bf4a3",
+      "mode": 493
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-usage/chevron-down.svg",
+      "target": ".config/herdr-app/mods/my-usage/chevron-down.svg",
+      "sha256": "be2f2e86753c4c6bc19b1cc196611b18597cc7a553580ed2bdf80f26a5e2440d",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-usage/chevron-right.svg",
+      "target": ".config/herdr-app/mods/my-usage/chevron-right.svg",
+      "sha256": "280d2c796344a22fb6cb7086edc90868a27c7812405cffb9be66a3c5835aa898",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-usage/main.js",
+      "target": ".config/herdr-app/mods/my-usage/main.js",
+      "sha256": "852021a798e56eb8c4034260335dfec75970da1bdf04f511d9d8fe898dde8d99",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-usage/mod.json",
+      "target": ".config/herdr-app/mods/my-usage/mod.json",
+      "sha256": "4dc858b89620bfe92ab697cd6b0824b014157542cdce32ec4580cad6aca7ab50",
+      "mode": 420
+    },
+    {
       "source": "files/.config/herdr-app/mods/scratch-terminal/main.js",
       "target": ".config/herdr-app/mods/scratch-terminal/main.js",
       "sha256": "b694dc0fe863a23bc60d666e1070bfa0ebfe3cc0d3f07d54718adc1ea50fbb0d",
@@ -262,7 +328,7 @@
     {
       "source": "files/.config/herdr/config.toml",
       "target": ".config/herdr/config.toml",
-      "sha256": "38c68981d19cf877fd1c076c744bc65fa905d8b3f5dc9bfd5b217fd9bf67aee3",
+      "sha256": "7deedcc7ebc3479f4a8f8d1934c0974031a196e0dd47bdb9361feb8220543421",
       "mode": 420
     },
     {
@@ -270,6 +336,12 @@
       "target": ".config/herdr/plugins.json",
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
       "mode": 420
+    },
+    {
+      "source": "files/.config/herdr/usage.sh",
+      "target": ".config/herdr/usage.sh",
+      "sha256": "8994e92c16e416e835e2c380e888f41ea7460bdbeb2d11d888c25645a0ec6d3d",
+      "mode": 493
     },
     {
       "source": "files/.config/hypr/autostart.lua",
@@ -771,7 +843,19 @@
     ".config/herdr-app/mods/scratch-terminal/mod.json": "Herdr app (personal)",
     ".config/herdr-app/mods/tui-prefix/main.js": "Herdr app (personal)",
     ".config/herdr-app/mods/tui-prefix/mod.json": "Herdr app (personal)",
-    ".config/herdr-app/mods/tui-prefix/shortcuts.test.mjs": "Herdr app (personal)"
+    ".config/herdr-app/mods/tui-prefix/shortcuts.test.mjs": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-sheet-side/agents.js": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-sheet-side/main.js": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-sheet-side/menus.js": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-sheet-side/mod.json": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-sheet-side/sidebar.js": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-sheet-side/spaces.js": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-usage/agy-usage.sh": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-usage/chevron-down.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-usage/chevron-right.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-usage/main.js": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-usage/mod.json": "Herdr app (personal)",
+    ".config/herdr/usage.sh": "Omarchy desktop"
   },
   "excluded": [
     "credentials, history, sessions, caches, trust, models-store, node_modules",
