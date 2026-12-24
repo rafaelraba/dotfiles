@@ -280,13 +280,31 @@
     {
       "source": "files/.config/herdr-app/mods/my-usage/main.js",
       "target": ".config/herdr-app/mods/my-usage/main.js",
-      "sha256": "852021a798e56eb8c4034260335dfec75970da1bdf04f511d9d8fe898dde8d99",
+      "sha256": "849ec008ade960f4eedd22a7af0a506434995f95dd0bc47610ab1cfb7fff6aa4",
       "mode": 420
     },
     {
       "source": "files/.config/herdr-app/mods/my-usage/mod.json",
       "target": ".config/herdr-app/mods/my-usage/mod.json",
       "sha256": "4dc858b89620bfe92ab697cd6b0824b014157542cdce32ec4580cad6aca7ab50",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-usage/nan-usage.sh",
+      "target": ".config/herdr-app/mods/my-usage/nan-usage.sh",
+      "sha256": "6628398d23ec2d73594f830997e37ba2dd076ed627e0fad73c14db587540fb4f",
+      "mode": 493
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-usage/nan.svg",
+      "target": ".config/herdr-app/mods/my-usage/nan.svg",
+      "sha256": "6d4b08ae2e6899e0e12e29e2e232a9c0df56901ff6085a14cc2ab184f929ad46",
+      "mode": 420
+    },
+    {
+      "source": "files/.config/herdr-app/mods/my-usage/refresh.svg",
+      "target": ".config/herdr-app/mods/my-usage/refresh.svg",
+      "sha256": "c6fb9e4a18e2a58f9933d30c5acc77dae1d3c0b386939e65f5b59ed3b3ce1d87",
       "mode": 420
     },
     {
@@ -855,7 +873,10 @@
     ".config/herdr-app/mods/my-usage/chevron-right.svg": "Herdr app (personal)",
     ".config/herdr-app/mods/my-usage/main.js": "Herdr app (personal)",
     ".config/herdr-app/mods/my-usage/mod.json": "Herdr app (personal)",
-    ".config/herdr/usage.sh": "Omarchy desktop"
+    ".config/herdr/usage.sh": "Omarchy desktop",
+    ".config/herdr-app/mods/my-usage/nan-usage.sh": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-usage/nan.svg": "Herdr app (personal)",
+    ".config/herdr-app/mods/my-usage/refresh.svg": "Herdr app (personal)"
   },
   "excluded": [
     "credentials, history, sessions, caches, trust, models-store, node_modules",
