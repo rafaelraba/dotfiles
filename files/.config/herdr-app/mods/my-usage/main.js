@@ -39,7 +39,7 @@ function nanPeriod(now = new Date()) {
 
 // Under 1% it keeps a decimal, so that some use doesn't read as none.
 function percentText(percent) {
-  return percent > 0 && percent < 0.95 ? `${Math.max(0.1, percent).toFixed(1).replace(".", ",")}%` : `${Math.round(percent)}%`;
+  return percent > 0 && percent < 0.95 ? `${Math.max(0.1, percent).toFixed(1)}%` : `${Math.round(percent)}%`;
 }
 
 function shortLabel(label) {
@@ -62,7 +62,7 @@ function agyLimits(text) {
 }
 
 function tokens(n) {
-  if (n >= 1e6) return `${(n / 1e6).toFixed(1).replace(".0", "").replace(".", ",")}M`;
+  if (n >= 1e6) return `${(n / 1e6).toFixed(1).replace(".0", "")}M`;
   return n >= 1000 ? `${Math.round(n / 1000)}k` : String(n);
 }
 
@@ -79,7 +79,7 @@ function nanRecord(text) {
   const record = { id: "nan", name: "NaN", limits: [] };
   const credits = report.credits;
   if (credits?.allowance > 0) {
-    record.limits = [{ label: "mes", percent: credits.used / credits.allowance, resetsAt: credits.period_end ?? "" }];
+    record.limits = [{ label: "month", percent: credits.used / credits.allowance, resetsAt: credits.period_end ?? "" }];
   } else if (Array.isArray(report.data)) {
     record.resetsAt = nanPeriod().resetsAt;
     record.models = Object.entries(NAN_QUOTAS).map(([model, quota]) => {
@@ -196,7 +196,7 @@ export default class Usage extends View {
       group.limits = (record.limits ?? []).map((l) => ({ label: shortLabel(l.label), left: timeLeft(l.resetsAt),
         percent: Math.max(0, Math.min(100, Math.round(l.percent * 100))) }))
         // Limits on one model group only matter once they're in use.
-        .filter((l) => ["5h", "7d", "mes"].includes(l.label) || l.percent > 0);
+        .filter((l) => ["5h", "7d", "month"].includes(l.label) || l.percent > 0);
       return group.limits.length ? [group] : [];
     });
   }
@@ -218,7 +218,7 @@ export default class Usage extends View {
   meter(t, g, l) {
     const label = l.label.length <= 2 ? 16 : Math.min(48, l.label.length * 7);
     return h_flex().id(`meter-${g.id}-${l.label}`).flex_1().min_w(0).gap(7).items_center().text_size(12)
-      .tooltip(`${l.label}: ${l.percent}% usado${l.left ? `, se reinicia en ${l.left}` : ""}`)
+      .tooltip(`${l.label}: ${l.percent}% used${l.left ? `, resets in ${l.left}` : ""}`)
       .child(div().w(label).flex_none().truncate().text_color(t.dim).child(l.label))
       .child(h_flex().flex_1().min_w(0).h(4).rounded(2).bg(t.selected)
         .child(div().w(`${l.percent}%`).min_w(l.percent ? 4 : 0).h(4).rounded(2).bg(this.color(t, g.id, l.percent))))
@@ -228,7 +228,7 @@ export default class Usage extends View {
   // A model with its own quota gets a line to itself.
   model(t, g, m) {
     return h_flex().id(`model-${g.id}-${m.name}`).h(METERS).flex_none().gap(7).items_center().text_size(12)
-      .tooltip(`${m.name}: ${tokens(m.used)} de ${tokens(m.quota)} tokens${g.left ? `, se reinicia en ${g.left}` : ""}`)
+      .tooltip(`${m.name}: ${tokens(m.used)} of ${tokens(m.quota)} tokens${g.left ? `, resets in ${g.left}` : ""}`)
       .child(div().w(112).flex_none().truncate().text_color(t.dim).child(m.name))
       .child(h_flex().flex_1().min_w(0).h(4).rounded(2).bg(t.selected)
         .child(div().w(`${m.percent}%`).min_w(m.percent ? 4 : 0).h(4).rounded(2).bg(this.color(t, g.id, m.percent))))
@@ -265,17 +265,17 @@ export default class Usage extends View {
       .on_size_change((size, cx) => { this.width = size.width; cx.notify(); });
     if (this.width < 200) return root;
     const title = h_flex().id("usage-title").gap(5).items_center().cursor_pointer().hover((s) => s.text_color(t.foreground))
-      .on_click((_e, cx) => this.toggle(cx)).child("Consumo")
+      .on_click((_e, cx) => this.toggle(cx)).child("Usage")
       .child(svg(`mods/my-usage/chevron-${this.folded ? "right" : "down"}.svg`).size(12).text_color(t.dim));
     const arrow = svg("mods/my-usage/refresh.svg").size(13).text_color(t.dim);
     const side = this.folded ? this.summary(t, groups)
       : h_flex().id("usage-refresh").size(22).items_center().justify_center().rounded(6).cursor_pointer()
-        .hover((s) => s.bg(t.hover)).tooltip("Actualizar").on_click((_e, cx) => this.refresh(cx))
+        .hover((s) => s.bg(t.hover)).tooltip("Refresh").on_click((_e, cx) => this.refresh(cx))
         .child(this.busy ? arrow.spin(900) : arrow);
     root.child(h_flex().h(HEADER - 1).flex_none().pl(8).pr(this.folded ? 8 : 4).items_center().justify_between()
       .text_size(13.5).font_medium().text_color(t.dim).child(title).child(side));
     if (this.folded) return root;
     return root.child(v_flex().gap(GAP).children(groups.length ? groups.map((g) => this.group(t, g))
-      : [div().px(8).text_size(13).text_color(t.dim).child("Sin datos de consumo")]));
+      : [div().px(8).text_size(13).text_color(t.dim).child("No usage data")]));
   }
 }

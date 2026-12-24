@@ -280,13 +280,13 @@
     {
       "source": "files/.config/herdr-app/mods/my-usage/main.js",
       "target": ".config/herdr-app/mods/my-usage/main.js",
-      "sha256": "849ec008ade960f4eedd22a7af0a506434995f95dd0bc47610ab1cfb7fff6aa4",
+      "sha256": "0010df65e31db8f0e8dbfeb5f6b0c4dd601842dbe248a5fbdc34562ac6a36dec",
       "mode": 420
     },
     {
       "source": "files/.config/herdr-app/mods/my-usage/mod.json",
       "target": ".config/herdr-app/mods/my-usage/mod.json",
-      "sha256": "4dc858b89620bfe92ab697cd6b0824b014157542cdce32ec4580cad6aca7ab50",
+      "sha256": "1f38bbcdccc7e572125556016795d56f500bc06596d083a6673fea356de20b39",
       "mode": 420
     },
     {
